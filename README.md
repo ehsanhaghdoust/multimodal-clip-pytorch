@@ -16,3 +16,17 @@ A clean PyTorch implementation of OpenAI's **Contrastive Language–Image Pretra
 ├── clip_flickr8k_from_scratch.ipynb   # End-to-end training, evaluation, and retrieval notebook
 ├── README.md                          # Project documentation
 └── requirements.txt                   # Dependencies
+```
+
+## Quickstart
+### Clone the repository:
+```text
+git clone [https://github.com/ehsanhaghdoust/multimodal-clip-pytorch.git](https://github.com/ehsanhaghdoust/multimodal-clip-pytorch.git)
+cd multimodal-clip-pytorch
+```
+
+
+### Install dependencies:
+```text
+pip install -r requirements.txt
+```
